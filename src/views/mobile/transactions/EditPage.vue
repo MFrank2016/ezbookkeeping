@@ -613,6 +613,7 @@ const pageTypeAndMode = getPageTypeNameMode();
 
 const {
     tt,
+    formatPlural,
     getMultiMonthAndDayLongNames,
     getMultiMonthdayShortNames,
     getMultiWeekdayLongNames,
@@ -844,9 +845,7 @@ const transactionDisplayScheduledFrequency = computed<string>(() => {
         return tt('Daily');
     } else if (template.scheduledFrequencyType === ScheduledTemplateFrequencyType.EveryNDays.type) {
         if (scheduledFrequencyValues.length) {
-            return tt('format.misc.everyNDays', {
-                n: scheduledFrequencyValues[0]
-            });
+            return formatPlural('everyNDays', scheduledFrequencyValues[0] as number);
         } else {
             return tt('Every N Days');
         }

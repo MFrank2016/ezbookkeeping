@@ -19,6 +19,7 @@
         "Korean": "ಕೊರಿಯನ್",
         "Dutch": "ಡಚ್",
         "Polish": "ಪೋಲಿಷ್",
+        "Portuguese": "ಪೋರ್ಚುಗೀಸ್",
         "Portuguese (Brazil)": "ಪೋರ್ಚುಗೀಸ್ (ಬ್ರೆಜಿಲ್)",
         "Romanian": "ರೊಮೇನಿಯನ್",
         "Russian": "ರಶಿಯನ್",
@@ -114,6 +115,64 @@
             "EndYYYY": "ವಿತ್ತೀಯ ವರ್ಷ {EndYYYY}",
             "EndYY": "ವಿತ್ತೀಯ ವರ್ಷ {EndYY}"
         },
+        "plural": {
+            "nHours": {
+                "zero": "{n} ಗಂಟೆಗಳು",
+                "one": "{n} ಗಂಟೆ",
+                "two": "{n} ಗಂಟೆಗಳು",
+                "few": "{n} ಗಂಟೆಗಳು",
+                "many": "{n} ಗಂಟೆಗಳು",
+                "other": "{n} ಗಂಟೆಗಳು"
+            },
+            "nDays": {
+                "zero": "{n} ದಿನಗಳು",
+                "one": "{n} ದಿನ",
+                "two": "{n} ದಿನಗಳು",
+                "few": "{n} ದಿನಗಳು",
+                "many": "{n} ದಿನಗಳು",
+                "other": "{n} ದಿನಗಳು"
+            },
+            "nMonths": {
+                "zero": "{n} ತಿಂಗಳು",
+                "one": "{n} ತಿಂಗಳು",
+                "two": "{n} ತಿಂಗಳು",
+                "few": "{n} ತಿಂಗಳು",
+                "many": "{n} ತಿಂಗಳು",
+                "other": "{n} ತಿಂಗಳು"
+            },
+            "everyNDays": {
+                "zero": "Every {n} days",
+                "one": "Every {n} day",
+                "two": "Every {n} days",
+                "few": "Every {n} days",
+                "many": "Every {n} days",
+                "other": "Every {n} days"
+            },
+            "recentNDays": {
+                "zero": "ಇತ್ತೀಚಿನ {n} ದಿನಗಳು",
+                "one": "ಇತ್ತೀಚಿನ {n} ದಿನ",
+                "two": "ಇತ್ತೀಚಿನ {n} ದಿನಗಳು",
+                "few": "ಇತ್ತೀಚಿನ {n} ದಿನಗಳು",
+                "many": "ಇತ್ತೀಚಿನ {n} ದಿನಗಳು",
+                "other": "ಇತ್ತೀಚಿನ {n} ದಿನಗಳು"
+            },
+            "recentNMonths": {
+                "zero": "ಇತ್ತೀಚಿನ {n} ತಿಂಗಳು",
+                "one": "ಇತ್ತೀಚಿನ {n} ತಿಂಗಳು",
+                "two": "ಇತ್ತೀಚಿನ {n} ತಿಂಗಳು",
+                "few": "ಇತ್ತೀಚಿನ {n} ತಿಂಗಳು",
+                "many": "ಇತ್ತೀಚಿನ {n} ತಿಂಗಳು",
+                "other": "ಇತ್ತೀಚಿನ {n} ತಿಂಗಳು"
+            },
+            "recentNYears": {
+                "zero": "ಇತ್ತೀಚಿನ {n} ವರ್ಷಗಳು",
+                "one": "ಇತ್ತೀಚಿನ {n} ವರ್ಷ",
+                "two": "ಇತ್ತೀಚಿನ {n} ವರ್ಷಗಳು",
+                "few": "ಇತ್ತೀಚಿನ {n} ವರ್ಷಗಳು",
+                "many": "ಇತ್ತೀಚಿನ {n} ವರ್ಷಗಳು",
+                "other": "ಇತ್ತೀಚಿನ {n} ವರ್ಷಗಳು"
+            }
+        },
         "volume": {
             "4K": "4K (approx. {size} KiB)",
             "2K": "2K (approx. {size} KiB)",
@@ -121,12 +180,7 @@
             "720p": "720p (approx. {size} KiB)"
         },
         "misc": {
-            "nHour": "{n} ಗಂಟೆ",
-            "nHours": "{n} ಗಂಟೆಗಳು",
-            "nDay": "{n} ದಿನ",
-            "nDays": "{n} ದಿನಗಳು",
-            "nMonth": "{n} Month",
-            "nMonths": "{n} Months",
+            "moreItems": "{count} more",
             "lineIndex": "Line {index}",
             "recordIndex": "Record {index}",
             "sheetIndex": "Sheet {index}",
@@ -151,7 +205,6 @@
             "everyMultiDaysOfWeek": "ಪ್ರತಿ {days}",
             "everyMultiDaysOfMonth": "ಪ್ರತಿ {days} ತಿಂಗಳಲ್ಲಿ",
             "everyMultiDaysOfYear": "Every {days} of year",
-            "everyNDays": "Every {n} days",
             "nextPostingTime": "Next posting: {time}",
             "youHaveAccounts": "ನೀವು {count} ಖಾತೆಗಳನ್ನು ದಾಖಲಿಸಿದ್ದೀರಿ",
             "addNewTag": "ಹೊಸ ಟ್ಯಾಗ್ ಸೇರಿಸಿ \"{tag}\"",
@@ -1680,8 +1733,6 @@
     "OR SUB": "OR SUB",
     "Today": "ಇಂದು",
     "Yesterday": "ನಿನ್ನೆ",
-    "Recent 7 days": "ಇತ್ತೀಚಿನ 7 ದಿನಗಳು",
-    "Recent 30 days": "ಇತ್ತೀಚಿನ 30 ದಿನಗಳು",
     "This week": "ಈ ವಾರ",
     "Last week": "ಕಳೆದ ವಾರ",
     "This month": "ಈ ತಿಂಗಳು",
@@ -1690,12 +1741,6 @@
     "Last year": "ಕಳೆದ ವರ್ಷ",
     "This fiscal year": "ಈ ಹಣಕಾಸು ವರ್ಷ",
     "Last fiscal year": "ಕಳೆದ ಹಣಕಾಸು ವರ್ಷ",
-    "Recent 12 months": "ಇತ್ತೀಚಿನ 12 ತಿಂಗಳು",
-    "Recent 24 months": "ಇತ್ತೀಚಿನ 24 ತಿಂಗಳು",
-    "Recent 36 months": "ಇತ್ತೀಚಿನ 36 ತಿಂಗಳು",
-    "Recent 2 years": "ಇತ್ತೀಚಿನ 2 ವರ್ಷಗಳು",
-    "Recent 3 years": "ಇತ್ತೀಚಿನ 3 ವರ್ಷಗಳು",
-    "Recent 5 years": "ಇತ್ತೀಚಿನ 5 ವರ್ಷಗಳು",
     "Previous Billing Cycle": "ಹಿಂದಿನ ಬಿಲ್ಲಿಂಗ್ ಚಕ್ರ",
     "Current Billing Cycle": "ಪ್ರಸ್ತುತ ಬಿಲ್ಲಿಂಗ್ ಚಕ್ರ",
     "Since Last Reconciled Time": "Since Last Reconciled Time",
@@ -1946,9 +1991,13 @@
     "Last month total": "Last month total",
     "Add Transaction Button": "Add Transaction Button",
     "Default Action": "Default Action",
+    "Add Transaction from Template": "Add Transaction from Template",
+    "Show Dropdown Menu": "Show Dropdown Menu",
     "View Details": "ವಿವರಗಳನ್ನು ನೋಡಿ",
     "Transaction List": "ವಹಿವಾಟು ಪಟ್ಟಿ",
     "Transaction Calendar": "ವಹಿವಾಟು ಕ್ಯಾಲೆಂಡರ್",
+    "Scheduled Transaction Calendar": "Scheduled Transaction Calendar",
+    "Maximum Items per Day": "Maximum Items per Day",
     "Transaction Gallery": "Transaction Gallery",
     "Transaction Details": "ವಹಿವಾಟಿನ ವಿವರಗಳು",
     "Statistics & Analysis": "ಸಂಖ್ಯಾಶಾಸ್ತ್ರ ಮತ್ತು ವಿಶ್ಲೇಷಣೆ",
@@ -3060,6 +3109,7 @@
     "An error occurred": "ದೋಷ ಸಂಭವಿಸಿದೆ",
     "Parameter Invalid": "ಅಮಾನ್ಯವಾದ ಪ್ಯಾರಾಮೀಟರ್",
     "Numeric Overflow": "ಸಂಖ್ಯಾ ಓವರ್‌ಫ್ಲೋ",
+    "Invalid Number": "Invalid Number",
     "Invalid date range": "Invalid date range",
     "Click to close": "ಮುಚ್ಚಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
 }

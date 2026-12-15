@@ -19,6 +19,7 @@
         "Korean": "Tiếng Hàn",
         "Dutch": "Tiếng Hà Lan",
         "Polish": "Tiếng Ba Lan",
+        "Portuguese": "Tiếng Bồ Đào Nha",
         "Portuguese (Brazil)": "Tiếng Bồ Đào Nha (Brazil)",
         "Romanian": "Tiếng România",
         "Russian": "Tiếng Nga",
@@ -114,6 +115,64 @@
             "EndYYYY": "FY {EndYYYY}",
             "EndYY": "FY {EndYY}"
         },
+        "plural": {
+            "nHours": {
+                "zero": "{n} giờ",
+                "one": "{n} giờ",
+                "two": "{n} giờ",
+                "few": "{n} giờ",
+                "many": "{n} giờ",
+                "other": "{n} giờ"
+            },
+            "nDays": {
+                "zero": "{n} ngày",
+                "one": "{n} ngày",
+                "two": "{n} ngày",
+                "few": "{n} ngày",
+                "many": "{n} ngày",
+                "other": "{n} ngày"
+            },
+            "nMonths": {
+                "zero": "{n} tháng",
+                "one": "{n} tháng",
+                "two": "{n} tháng",
+                "few": "{n} tháng",
+                "many": "{n} tháng",
+                "other": "{n} tháng"
+            },
+            "everyNDays": {
+                "zero": "Every {n} days",
+                "one": "Every {n} day",
+                "two": "Every {n} days",
+                "few": "Every {n} days",
+                "many": "Every {n} days",
+                "other": "Every {n} days"
+            },
+            "recentNDays": {
+                "zero": "{n} ngày gần đây",
+                "one": "{n} ngày gần đây",
+                "two": "{n} ngày gần đây",
+                "few": "{n} ngày gần đây",
+                "many": "{n} ngày gần đây",
+                "other": "{n} ngày gần đây"
+            },
+            "recentNMonths": {
+                "zero": "{n} tháng gần đây",
+                "one": "{n} tháng gần đây",
+                "two": "{n} tháng gần đây",
+                "few": "{n} tháng gần đây",
+                "many": "{n} tháng gần đây",
+                "other": "{n} tháng gần đây"
+            },
+            "recentNYears": {
+                "zero": "{n} năm gần đây",
+                "one": "{n} năm gần đây",
+                "two": "{n} năm gần đây",
+                "few": "{n} năm gần đây",
+                "many": "{n} năm gần đây",
+                "other": "{n} năm gần đây"
+            }
+        },
         "volume": {
             "4K": "4K (approx. {size} KiB)",
             "2K": "2K (approx. {size} KiB)",
@@ -121,12 +180,7 @@
             "720p": "720p (approx. {size} KiB)"
         },
         "misc": {
-            "nHour": "{n} Hour",
-            "nHours": "{n} Hours",
-            "nDay": "{n} Day",
-            "nDays": "{n} Days",
-            "nMonth": "{n} Month",
-            "nMonths": "{n} Months",
+            "moreItems": "{count} more",
             "lineIndex": "Line {index}",
             "recordIndex": "Record {index}",
             "sheetIndex": "Sheet {index}",
@@ -151,7 +205,6 @@
             "everyMultiDaysOfWeek": "Mỗi {days}",
             "everyMultiDaysOfMonth": "Mỗi ngày {days} trong tháng",
             "everyMultiDaysOfYear": "Every {days} of year",
-            "everyNDays": "Every {n} days",
             "nextPostingTime": "Next posting: {time}",
             "youHaveAccounts": "Bạn đã ghi nhận {count} tài khoản",
             "addNewTag": "Add new tag \"{tag}\"",
@@ -1680,8 +1733,6 @@
     "OR SUB": "OR SUB",
     "Today": "Hôm nay",
     "Yesterday": "Hôm qua",
-    "Recent 7 days": "7 ngày gần đây",
-    "Recent 30 days": "30 ngày gần đây",
     "This week": "Tuần này",
     "Last week": "Tuần trước",
     "This month": "Tháng này",
@@ -1690,12 +1741,6 @@
     "Last year": "Năm ngoái",
     "This fiscal year": "This fiscal year",
     "Last fiscal year": "Last fiscal year",
-    "Recent 12 months": "12 tháng gần đây",
-    "Recent 24 months": "24 tháng gần đây",
-    "Recent 36 months": "36 tháng gần đây",
-    "Recent 2 years": "2 năm gần đây",
-    "Recent 3 years": "3 năm gần đây",
-    "Recent 5 years": "5 năm gần đây",
     "Previous Billing Cycle": "Previous Billing Cycle",
     "Current Billing Cycle": "Current Billing Cycle",
     "Since Last Reconciled Time": "Since Last Reconciled Time",
@@ -1946,9 +1991,13 @@
     "Last month total": "Last month total",
     "Add Transaction Button": "Add Transaction Button",
     "Default Action": "Default Action",
+    "Add Transaction from Template": "Add Transaction from Template",
+    "Show Dropdown Menu": "Show Dropdown Menu",
     "View Details": "Xem chi tiết",
     "Transaction List": "Danh sách giao dịch",
     "Transaction Calendar": "Transaction Calendar",
+    "Scheduled Transaction Calendar": "Scheduled Transaction Calendar",
+    "Maximum Items per Day": "Maximum Items per Day",
     "Transaction Gallery": "Transaction Gallery",
     "Transaction Details": "Chi tiết giao dịch",
     "Statistics & Analysis": "Thống kê & Phân tích",
@@ -3060,6 +3109,7 @@
     "An error occurred": "Đã xảy ra lỗi",
     "Parameter Invalid": "Tham số không hợp lệ",
     "Numeric Overflow": "Tràn số",
+    "Invalid Number": "Invalid Number",
     "Invalid date range": "Invalid date range",
     "Click to close": "Nhấp để đóng"
 }

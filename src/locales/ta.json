@@ -19,6 +19,7 @@
         "Korean": "கொரியன்",
         "Dutch": "டச்சு",
         "Polish": "போலிஷ்",
+        "Portuguese": "போர்த்துகீசியம்",
         "Portuguese (Brazil)": "போர்த்துகீசியம் (பிரேசில்)",
         "Romanian": "ருமேனிய மொழி",
         "Russian": "ரஷ்யன்",
@@ -114,6 +115,64 @@
             "EndYYYY": "நிதியாண்டு {EndYYYY}",
             "EndYY": "நிதியாண்டு {EndYY}"
         },
+        "plural": {
+            "nHours": {
+                "zero": "{n} மணி நேரங்கள்",
+                "one": "{n} மணி நேரம்",
+                "two": "{n} மணி நேரங்கள்",
+                "few": "{n} மணி நேரங்கள்",
+                "many": "{n} மணி நேரங்கள்",
+                "other": "{n} மணி நேரங்கள்"
+            },
+            "nDays": {
+                "zero": "{n} நாட்கள்",
+                "one": "{n} நாள்",
+                "two": "{n} நாட்கள்",
+                "few": "{n} நாட்கள்",
+                "many": "{n} நாட்கள்",
+                "other": "{n} நாட்கள்"
+            },
+            "nMonths": {
+                "zero": "{n} மாதம்",
+                "one": "{n} மாதம்",
+                "two": "{n} மாதம்",
+                "few": "{n} மாதம்",
+                "many": "{n} மாதம்",
+                "other": "{n} மாதம்"
+            },
+            "everyNDays": {
+                "zero": "Every {n} days",
+                "one": "Every {n} day",
+                "two": "Every {n} days",
+                "few": "Every {n} days",
+                "many": "Every {n} days",
+                "other": "Every {n} days"
+            },
+            "recentNDays": {
+                "zero": "சமீபத்திய {n} நாட்கள்",
+                "one": "சமீபத்திய {n} நாள்",
+                "two": "சமீபத்திய {n} நாட்கள்",
+                "few": "சமீபத்திய {n} நாட்கள்",
+                "many": "சமீபத்திய {n} நாட்கள்",
+                "other": "சமீபத்திய {n} நாட்கள்"
+            },
+            "recentNMonths": {
+                "zero": "சமீபத்திய {n} மாதம்",
+                "one": "சமீபத்திய {n} மாதம்",
+                "two": "சமீபத்திய {n} மாதம்",
+                "few": "சமீபத்திய {n} மாதம்",
+                "many": "சமீபத்திய {n} மாதம்",
+                "other": "சமீபத்திய {n} மாதம்"
+            },
+            "recentNYears": {
+                "zero": "சமீபத்திய {n} ஆண்டுகள்",
+                "one": "சமீபத்திய {n} ஆண்டு",
+                "two": "சமீபத்திய {n} ஆண்டுகள்",
+                "few": "சமீபத்திய {n} ஆண்டுகள்",
+                "many": "சமீபத்திய {n} ஆண்டுகள்",
+                "other": "சமீபத்திய {n} ஆண்டுகள்"
+            }
+        },
         "volume": {
             "4K": "4K (approx. {size} KiB)",
             "2K": "2K (approx. {size} KiB)",
@@ -121,12 +180,7 @@
             "720p": "720p (approx. {size} KiB)"
         },
         "misc": {
-            "nHour": "{n} மணி நேரம்",
-            "nHours": "{n} மணி நேரங்கள்",
-            "nDay": "{n} நாள்",
-            "nDays": "{n} நாட்கள்",
-            "nMonth": "{n} Month",
-            "nMonths": "{n} Months",
+            "moreItems": "{count} more",
             "lineIndex": "Line {index}",
             "recordIndex": "Record {index}",
             "sheetIndex": "Sheet {index}",
@@ -151,7 +205,6 @@
             "everyMultiDaysOfWeek": "ஒவ்வொரு {days}",
             "everyMultiDaysOfMonth": "மாதத்தில் ஒவ்வொரு {days}",
             "everyMultiDaysOfYear": "Every {days} of year",
-            "everyNDays": "Every {n} days",
             "nextPostingTime": "Next posting: {time}",
             "youHaveAccounts": "நீங்கள் {count} கணக்குகளை பதிவு செய்துள்ளீர்கள்",
             "addNewTag": "புதிய குறிச்சொல் சேர்க்க \"{tag}\"",
@@ -1680,8 +1733,6 @@
     "OR SUB": "OR SUB",
     "Today": "இன்று",
     "Yesterday": "நேற்று",
-    "Recent 7 days": "சமீபத்திய 7 நாட்கள்",
-    "Recent 30 days": "சமீபத்திய 30 நாட்கள்",
     "This week": "இந்த வாரம்",
     "Last week": "கடந்த வாரம்",
     "This month": "இந்த மாதம்",
@@ -1690,12 +1741,6 @@
     "Last year": "கடந்த வருடம்",
     "This fiscal year": "இந்த நிதி ஆண்டு",
     "Last fiscal year": "கடந்த நிதி ஆண்டு",
-    "Recent 12 months": "சமீபத்திய 12 மாதம்",
-    "Recent 24 months": "சமீபத்திய 24 மாதம்",
-    "Recent 36 months": "சமீபத்திய 36 மாதம்",
-    "Recent 2 years": "சமீபத்திய 2 ஆண்டுகள்",
-    "Recent 3 years": "சமீபத்திய 3 ஆண்டுகள்",
-    "Recent 5 years": "சமீபத்திய 5 ஆண்டுகள்",
     "Previous Billing Cycle": "முந்தைய பில்லிங் சுழற்சி",
     "Current Billing Cycle": "தற்போதைய பில்லிங் சுழற்சி",
     "Since Last Reconciled Time": "Since Last Reconciled Time",
@@ -1946,9 +1991,13 @@
     "Last month total": "Last month total",
     "Add Transaction Button": "Add Transaction Button",
     "Default Action": "Default Action",
+    "Add Transaction from Template": "Add Transaction from Template",
+    "Show Dropdown Menu": "Show Dropdown Menu",
     "View Details": "விவரங்களை பார்க்கவும்",
     "Transaction List": "பரிவர்த்தனை பட்டியல்",
     "Transaction Calendar": "பரிவர்த்தனை நாட்காட்டி",
+    "Scheduled Transaction Calendar": "Scheduled Transaction Calendar",
+    "Maximum Items per Day": "Maximum Items per Day",
     "Transaction Gallery": "Transaction Gallery",
     "Transaction Details": "பரிவர்த்தனையின் விவரங்கள்",
     "Statistics & Analysis": "புள்ளியியல் மற்றும் பகுப்பாய்வு",
@@ -3060,6 +3109,7 @@
     "An error occurred": "பிழை ஏற்பட்டது",
     "Parameter Invalid": "தவறான அளவுரு",
     "Numeric Overflow": "எண் வழிதல்",
+    "Invalid Number": "Invalid Number",
     "Invalid date range": "Invalid date range",
     "Click to close": "மூட கிளிக் செய்யவும்"
 }

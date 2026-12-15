@@ -19,6 +19,7 @@
         "Korean": "เกาหลี",
         "Dutch": "ดัตช์",
         "Polish": "โปแลนด์",
+        "Portuguese": "โปรตุเกส",
         "Portuguese (Brazil)": "โปรตุเกส (บราซิล)",
         "Romanian": "โรมาเนีย",
         "Russian": "รัสเซีย",
@@ -114,6 +115,64 @@
             "EndYYYY": "ปีงบประมาณ {EndYYYY}",
             "EndYY": "ปีงบประมาณ {EndYY}"
         },
+        "plural": {
+            "nHours": {
+                "zero": "{n} ชั่วโมง",
+                "one": "{n} ชั่วโมง",
+                "two": "{n} ชั่วโมง",
+                "few": "{n} ชั่วโมง",
+                "many": "{n} ชั่วโมง",
+                "other": "{n} ชั่วโมง"
+            },
+            "nDays": {
+                "zero": "{n} วัน",
+                "one": "{n} วัน",
+                "two": "{n} วัน",
+                "few": "{n} วัน",
+                "many": "{n} วัน",
+                "other": "{n} วัน"
+            },
+            "nMonths": {
+                "zero": "{n} เดือน",
+                "one": "{n} เดือน",
+                "two": "{n} เดือน",
+                "few": "{n} เดือน",
+                "many": "{n} เดือน",
+                "other": "{n} เดือน"
+            },
+            "everyNDays": {
+                "zero": "Every {n} days",
+                "one": "Every {n} day",
+                "two": "Every {n} days",
+                "few": "Every {n} days",
+                "many": "Every {n} days",
+                "other": "Every {n} days"
+            },
+            "recentNDays": {
+                "zero": "{n} วันที่ผ่านมา",
+                "one": "{n} วันที่ผ่านมา",
+                "two": "{n} วันที่ผ่านมา",
+                "few": "{n} วันที่ผ่านมา",
+                "many": "{n} วันที่ผ่านมา",
+                "other": "{n} วันที่ผ่านมา"
+            },
+            "recentNMonths": {
+                "zero": "{n} เดือนที่ผ่านมา",
+                "one": "{n} เดือนที่ผ่านมา",
+                "two": "{n} เดือนที่ผ่านมา",
+                "few": "{n} เดือนที่ผ่านมา",
+                "many": "{n} เดือนที่ผ่านมา",
+                "other": "{n} เดือนที่ผ่านมา"
+            },
+            "recentNYears": {
+                "zero": "{n} ปีที่ผ่านมา",
+                "one": "{n} ปีที่ผ่านมา",
+                "two": "{n} ปีที่ผ่านมา",
+                "few": "{n} ปีที่ผ่านมา",
+                "many": "{n} ปีที่ผ่านมา",
+                "other": "{n} ปีที่ผ่านมา"
+            }
+        },
         "volume": {
             "4K": "4K (approx. {size} KiB)",
             "2K": "2K (approx. {size} KiB)",
@@ -121,12 +180,7 @@
             "720p": "720p (approx. {size} KiB)"
         },
         "misc": {
-            "nHour": "{n} Hour",
-            "nHours": "{n} Hours",
-            "nDay": "{n} Day",
-            "nDays": "{n} Days",
-            "nMonth": "{n} Month",
-            "nMonths": "{n} Months",
+            "moreItems": "{count} more",
             "lineIndex": "Line {index}",
             "recordIndex": "Record {index}",
             "sheetIndex": "Sheet {index}",
@@ -151,7 +205,6 @@
             "everyMultiDaysOfWeek": "ทุกๆ {days}",
             "everyMultiDaysOfMonth": "ทุกๆ {days} ของเดือน",
             "everyMultiDaysOfYear": "Every {days} of year",
-            "everyNDays": "Every {n} days",
             "nextPostingTime": "Next posting: {time}",
             "youHaveAccounts": "คุณได้บันทึกบัญชี {count} บัญชี",
             "addNewTag": "เพิ่มแท็กใหม่ \"{tag}\"",
@@ -1680,8 +1733,6 @@
     "OR SUB": "OR SUB",
     "Today": "วันนี้",
     "Yesterday": "เมื่อวาน",
-    "Recent 7 days": "7 วันที่ผ่านมา",
-    "Recent 30 days": "30 วันที่ผ่านมา",
     "This week": "สัปดาห์นี้",
     "Last week": "สัปดาห์ที่แล้ว",
     "This month": "เดือนนี้",
@@ -1690,12 +1741,6 @@
     "Last year": "ปีที่แล้ว",
     "This fiscal year": "ปีงบประมาณนี้",
     "Last fiscal year": "ปีงบประมาณที่แล้ว",
-    "Recent 12 months": "12 เดือนที่ผ่านมา",
-    "Recent 24 months": "24 เดือนที่ผ่านมา",
-    "Recent 36 months": "36 เดือนที่ผ่านมา",
-    "Recent 2 years": "2 ปีที่ผ่านมา",
-    "Recent 3 years": "3 ปีที่ผ่านมา",
-    "Recent 5 years": "5 ปีที่ผ่านมา",
     "Previous Billing Cycle": "รอบบิลก่อนหน้า",
     "Current Billing Cycle": "รอบบิลปัจจุบัน",
     "Since Last Reconciled Time": "Since Last Reconciled Time",
@@ -1946,9 +1991,13 @@
     "Last month total": "Last month total",
     "Add Transaction Button": "Add Transaction Button",
     "Default Action": "Default Action",
+    "Add Transaction from Template": "Add Transaction from Template",
+    "Show Dropdown Menu": "Show Dropdown Menu",
     "View Details": "ดูรายละเอียด",
     "Transaction List": "รายการธุรกรรม",
     "Transaction Calendar": "ปฏิทินธุรกรรม",
+    "Scheduled Transaction Calendar": "Scheduled Transaction Calendar",
+    "Maximum Items per Day": "Maximum Items per Day",
     "Transaction Gallery": "Transaction Gallery",
     "Transaction Details": "รายละเอียดธุรกรรม",
     "Statistics & Analysis": "สถิติ & การวิเคราะห์",
@@ -3060,6 +3109,7 @@
     "An error occurred": "เกิดข้อผิดพลาด",
     "Parameter Invalid": "พารามิเตอร์ไม่ถูกต้อง",
     "Numeric Overflow": "ตัวเลขล้น",
+    "Invalid Number": "Invalid Number",
     "Invalid date range": "Invalid date range",
     "Click to close": "คลิกเพื่อปิด"
 }

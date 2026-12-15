@@ -19,6 +19,7 @@
         "Korean": "Korean",
         "Dutch": "Dutch",
         "Polish": "Polish",
+        "Portuguese": "Portuguese",
         "Portuguese (Brazil)": "Portuguese (Brazil)",
         "Romanian": "Romanian",
         "Russian": "Russian",
@@ -114,6 +115,64 @@
             "EndYYYY": "FY {EndYYYY}",
             "EndYY": "FY {EndYY}"
         },
+        "plural": {
+            "nHours": {
+                "zero": "{n} Hours",
+                "one": "{n} Hour",
+                "two": "{n} Hours",
+                "few": "{n} Hours",
+                "many": "{n} Hours",
+                "other": "{n} Hours"
+            },
+            "nDays": {
+                "zero": "{n} Days",
+                "one": "{n} Day",
+                "two": "{n} Days",
+                "few": "{n} Days",
+                "many": "{n} Days",
+                "other": "{n} Days"
+            },
+            "nMonths": {
+                "zero": "{n} Months",
+                "one": "{n} Month",
+                "two": "{n} Months",
+                "few": "{n} Months",
+                "many": "{n} Months",
+                "other": "{n} Months"
+            },
+            "everyNDays": {
+                "zero": "Every {n} days",
+                "one": "Every {n} day",
+                "two": "Every {n} days",
+                "few": "Every {n} days",
+                "many": "Every {n} days",
+                "other": "Every {n} days"
+            },
+            "recentNDays": {
+                "zero": "Recent {n} days",
+                "one": "Recent {n} day",
+                "two": "Recent {n} days",
+                "few": "Recent {n} days",
+                "many": "Recent {n} days",
+                "other": "Recent {n} days"
+            },
+            "recentNMonths": {
+                "zero": "Recent {n} months",
+                "one": "Recent {n} month",
+                "two": "Recent {n} months",
+                "few": "Recent {n} months",
+                "many": "Recent {n} months",
+                "other": "Recent {n} months"
+            },
+            "recentNYears": {
+                "zero": "Recent {n} years",
+                "one": "Recent {n} year",
+                "two": "Recent {n} years",
+                "few": "Recent {n} years",
+                "many": "Recent {n} years",
+                "other": "Recent {n} years"
+            }
+        },
         "volume": {
             "4K": "4K (approx. {size} KiB)",
             "2K": "2K (approx. {size} KiB)",
@@ -121,12 +180,7 @@
             "720p": "720p (approx. {size} KiB)"
         },
         "misc": {
-            "nHour": "{n} Hour",
-            "nHours": "{n} Hours",
-            "nDay": "{n} Day",
-            "nDays": "{n} Days",
-            "nMonth": "{n} Month",
-            "nMonths": "{n} Months",
+            "moreItems": "{count} more",
             "lineIndex": "Line {index}",
             "recordIndex": "Record {index}",
             "sheetIndex": "Sheet {index}",
@@ -151,7 +205,6 @@
             "everyMultiDaysOfWeek": "Every {days}",
             "everyMultiDaysOfMonth": "Every {days} of month",
             "everyMultiDaysOfYear": "Every {days} of year",
-            "everyNDays": "Every {n} days",
             "nextPostingTime": "Next posting: {time}",
             "youHaveAccounts": "You have recorded {count} accounts",
             "addNewTag": "Add new tag \"{tag}\"",
@@ -1680,8 +1733,6 @@
     "OR SUB": "OR SUB",
     "Today": "Today",
     "Yesterday": "Yesterday",
-    "Recent 7 days": "Recent 7 days",
-    "Recent 30 days": "Recent 30 days",
     "This week": "This week",
     "Last week": "Last week",
     "This month": "This month",
@@ -1690,12 +1741,6 @@
     "Last year": "Last year",
     "This fiscal year": "This fiscal year",
     "Last fiscal year": "Last fiscal year",
-    "Recent 12 months": "Recent 12 months",
-    "Recent 24 months": "Recent 24 months",
-    "Recent 36 months": "Recent 36 months",
-    "Recent 2 years": "Recent 2 years",
-    "Recent 3 years": "Recent 3 years",
-    "Recent 5 years": "Recent 5 years",
     "Previous Billing Cycle": "Previous Billing Cycle",
     "Current Billing Cycle": "Current Billing Cycle",
     "Since Last Reconciled Time": "Since Last Reconciled Time",
@@ -1946,9 +1991,13 @@
     "Last month total": "Last month total",
     "Add Transaction Button": "Add Transaction Button",
     "Default Action": "Default Action",
+    "Add Transaction from Template": "Add Transaction from Template",
+    "Show Dropdown Menu": "Show Dropdown Menu",
     "View Details": "View Details",
     "Transaction List": "Transaction List",
     "Transaction Calendar": "Transaction Calendar",
+    "Scheduled Transaction Calendar": "Scheduled Transaction Calendar",
+    "Maximum Items per Day": "Maximum Items per Day",
     "Transaction Gallery": "Transaction Gallery",
     "Transaction Details": "Transaction Details",
     "Statistics & Analysis": "Statistics & Analysis",
@@ -3060,6 +3109,7 @@
     "An error occurred": "An error occurred",
     "Parameter Invalid": "Parameter Invalid",
     "Numeric Overflow": "Numeric Overflow",
+    "Invalid Number": "Invalid Number",
     "Invalid date range": "Invalid date range",
     "Click to close": "Click to close"
 }
