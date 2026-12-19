@@ -23,7 +23,8 @@
         "wavebyrd",
         "yllhwa",
         "moamen-ui",
-        "dmytro-kaliuzhnyi"
+        "dmytro-kaliuzhnyi",
+        "divitperiwal"
     ],
     "translators": {
         "ar": [
@@ -43,7 +44,8 @@
             "Miguelonlonlon",
             "abrugues",
             "AndresTeller",
-            "diegofercri"
+            "diegofercri",
+            "rapkyt"
         ],
         "fr": [
             "brieucdlf",
@@ -99,6 +101,9 @@
         ],
         "sl": [
             "thehijacker"
+        ],
+        "sv": [
+            "0xNorin"
         ],
         "ta": [
             "hhharsha36"
